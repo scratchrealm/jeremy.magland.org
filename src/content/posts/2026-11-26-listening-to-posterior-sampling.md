@@ -19,7 +19,7 @@ The best way to get a feel for how this works is to try try out the live demo.
 
 ![The Listen panel: playback settings, six octave channels each assigned a quantity with a trace strip and histogram, and a scatter plot of x1 against x2 following the current chain](../../assets/posts/2026-11-26-listening-to-posterior-sampling/screenshot-2.png)
 
-This web application uses [Stan Playground](https://stan-playground.flatironinstitute.org/) technology to compile and sample from Stan models entirely in the browser. Select example model from the dropdown, click "Sample", and then "Play" to hear the sonified draws of each chain.
+This web application uses [Stan Playground](https://stan-playground.flatironinstitute.org/) technology to compile and sample from [Stan](https://mc-stan.org/) models entirely in the browser. Select example model from the dropdown, click "Sample", and then "Play" to hear the sonified draws of each chain.
 
 In the first example "Independent normals", the chains converge very quickly to sampling the Gaussian posterior, so you immediately hear the steady, uniform hum. [Listen](/audio/2026-11-26-listening-to-posterior-sampling/normal.wav)
 
