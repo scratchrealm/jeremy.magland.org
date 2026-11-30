@@ -1,10 +1,10 @@
 ---
-title: Listening to Posterior Sampling
+title: Listening to MCMC Sampling
 ---
 
-The usual way to determine whether a Monte Carlo sampler has sufficiently converged to the posterior is to use statistics such as R-hat, but visualizations can complement this and provide greater intuition into the sampling chain. While several dimensions can be shown in separate trace plots, you can typically see channels independently from one another. Here we explore sonification as a way to get further insight, complementary to visualization, and allow simultaneous sensing of six (or perhaps more) dimensions.
+The usual way to determine whether a Monte Carlo sampler has sufficiently converged to the target distribution is to use statistics such as R-hat, but visualizations can complement this and provide greater intuition into the sampling chain. While several dimensions can be shown in separate trace plots, you can typically see channels independently from one another. Here we explore sonification as a way to get further insight, complementary to visualization, and allow simultaneous sensing of six (or perhaps more) dimensions.
 
-The human ear has evolved to hear multiple data streams or channels simultaneously. Think of multiple instruments in a song. You can resolve them in your mind individually, but also hear them working together during the course of the performance. In the context of sampling a posterior distribution, this could be used to simultaneously hear multiple parameters or dimensions in order to get insight into the convergence behavior as well as to hear the effective correlation time. It could also be used to hear differences between chains that may be sampling different parts of the posterior distribution.
+The human ear has evolved to hear multiple data streams or channels simultaneously. Think of multiple instruments in a song. You can resolve them in your mind individually, but also hear them working together during the course of the performance. In the context of sampling a distribution, this could be used to simultaneously hear multiple parameters or dimensions in order to get insight into the convergence behavior as well as to hear the effective correlation time. It could also be used to hear differences between chains that may be sampling different parts of the distribution.
 
 I tried this out by assigning each of six parameters to its own frequency band. For simplicity I allocated one octave per channel/parameter. The range of human hearing is roughly 20 Hz to 20 kHz, or around 10 octaves. However, the low and high ends are not as easy to hear. So I selected six comfortably audible octaves in the middle of this range, from 80 Hz up to 5120 Hz.
 
