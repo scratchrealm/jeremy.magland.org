@@ -128,6 +128,8 @@ body {
 
 .prose img {
   max-width: 100%;
+  /* Astro sets width and height attributes; keep the aspect ratio when the width is capped. */
+  height: auto;
 }
 
 /* Portrait on the home page */
