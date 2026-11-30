@@ -132,6 +132,35 @@ body {
   height: auto;
 }
 
+/* Audio player for a paragraph ending in a link to an audio file
+   (src/lib/rehype-audio-links.mjs) */
+
+.prose .audio-clip {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: -0.25rem 0 1.5rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--link);
+  border-radius: 6px;
+  background: var(--bg-code);
+}
+
+.prose .audio-clip figcaption {
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--link);
+  white-space: nowrap;
+}
+
+.prose .audio-clip audio {
+  flex: 1;
+  min-width: 0;
+  height: 2.5rem;
+}
+
 /* Portrait on the home page */
 
 .prose .portrait {
