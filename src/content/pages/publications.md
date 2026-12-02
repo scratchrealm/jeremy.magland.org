@@ -7,6 +7,9 @@ description: >-
 
 # Publications
 
+- Gelman A, Jaffe AH, Carlson E, Greengard P, **Magland J**. The Squealer: Sensification of model exploration and model misfit. *Journal of Reproducible Statistics*, 2026.
+  [doi:10.68365/jrepstat.2026.16](https://doi.org/10.68365/jrepstat.2026.16)
+
 - **Magland J**. Computing the entropy rate of a quantized stationary Gaussian process. *arXiv preprint*, 2026.
   [arXiv:2609.18784](https://arxiv.org/abs/2609.18784)
 
